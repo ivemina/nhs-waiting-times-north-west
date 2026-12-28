@@ -1,0 +1,41 @@
+{
+  "ae_latest_month": "November 2026",
+  "rtt_latest_month": "October 2026",
+  "ae_local_pct_latest": 51.1,
+  "ae_england_pct_latest": 59.1,
+  "ae_nw_pct_latest": 57.8,
+  "ae_local_pct_nov2019": 67.1,
+  "ae_england_pct_nov2019": 74.6,
+  "ae_local_attendances_latest": 66097,
+  "ae_local_12plus_latest": 4713,
+  "ae_england_12plus_latest": 62535,
+  "winter_pct_2023plus": 51.8,
+  "nonwinter_pct_2023plus": 53.4,
+  "demeaned_corr_attendance_performance": -0.2,
+  "rtt_local_latest": {
+    "pathways": 289920,
+    "pct_within_18": 65.7,
+    "over_52": 3868
+  },
+  "rtt_england_reported_latest": {
+    "pathways": 7110719,
+    "pct_within_18": 65.8,
+    "over_52": 116849
+  },
+  "rtt_nw_latest": {
+    "pathways": 1062826,
+    "pct_within_18": 65.2,
+    "over_52": 16572
+  },
+  "rtt_local_first": {
+    "pathways": 310810,
+    "pct_within_18": 55.4,
+    "over_52": 16824
+  },
+  "rtt_england_first": {
+    "pathways": 7734325,
+    "pct_within_18": 58.2,
+    "over_52": 379543
+  },
+  "rtt_first_month": "October 2023"
+}

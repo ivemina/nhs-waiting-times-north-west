@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy
+plotly==5.24.1
+streamlit>=1.30
+openpyxl
+kaleido==0.2.1
+pytest
+# optional, only for src/pyspark_example.py (also needs Java):
+# pyspark

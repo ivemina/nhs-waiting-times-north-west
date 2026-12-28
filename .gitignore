@@ -1,0 +1,7 @@
+data/raw/ae/*
+data/raw/rtt/*
+!data/raw/.gitkeep
+data/*.db
+__pycache__/
+.venv/
+.pytest_cache/
